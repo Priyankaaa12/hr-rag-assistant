@@ -1,0 +1,60 @@
+EMPLOYEE BENEFITS & EXPENSE REIMBURSEMENT POLICY
+TechCorp India Pvt. Ltd. | HR Policy Manual – Chapter 4
+
+=== HEALTH INSURANCE ===
+- Group Mediclaim: Coverage of ₹5,00,000 per family (employee + spouse + 2 children).
+- Hospitalization claims: Submit within 30 days of discharge to HR.
+- Pre-existing conditions are covered after 24 months of employment.
+- Dental and vision: Not covered under base policy. Optional top-up available at ₹2,500/year.
+- Contact: insurance@techcorp.in or call HR helpdesk ext. 1001.
+
+=== TRAVEL REIMBURSEMENT ===
+TRAVEL REIMBURSEMENT Grade A (Manager & above): Air travel Business class for flights over 4 hours, Economy for shorter flights. Hotel up to 6000 rupees per night Tier-1 cities, 4000 rupees other cities. Daily allowance DA 800 rupees per day domestic, 2500 rupees per day international.
+
+TRAVEL REIMBURSEMENT Grade B (Senior Engineer / Team Lead): Air travel Economy class always. Hotel up to 4000 rupees per night Tier-1 cities, 2500 rupees per night other cities. Daily allowance DA 600 rupees per day domestic, 1800 rupees per day international.
+
+TRAVEL REIMBURSEMENT Grade C (Engineer / Associate): Train travel AC-2 or AC-3 preferred for distances under 500 km. Hotel up to 2500 rupees per night. Daily allowance DA 400 rupees per day domestic.
+
+All expense claims must be submitted within 15 days of travel via the HRMS portal with original bills.
+
+SUBMISSION: All expense claims must be submitted within 15 days of travel via the HRMS portal with original bills.
+
+=== MOBILE & INTERNET REIMBURSEMENT ===
+- Grade A: ₹1,500/month mobile + ₹1,000/month internet.
+- Grade B: ₹1,000/month mobile + ₹750/month internet.
+- Grade C: ₹500/month mobile. Internet not covered.
+- Submit bills by the 25th of every month. Reimbursed in the same month's salary.
+
+=== PROFESSIONAL DEVELOPMENT ===
+- Annual Learning Budget: ₹30,000 per employee.
+- Covers: Online courses (Coursera, Udemy, LinkedIn Learning), certifications, conferences.
+- Requires manager approval via Learning & Development portal before purchase.
+- Reimbursement within 30 days of course completion proof.
+- Certifications funded by company: 1-year bond clause applies for certifications > ₹20,000.
+
+=== PROVIDENT FUND (PF) ===
+- Employee contribution: 12% of Basic Salary.
+- Employer contribution: 12% of Basic Salary.
+- Employees can view PF balance on EPFO portal (epfindia.gov.in) using UAN.
+- PF withdrawal allowed after 5 years of continuous service (tax-free).
+
+=== GRATUITY ===
+- Eligible after 5 years of continuous service.
+- Formula: (Last drawn basic salary × 15 × years of service) / 26.
+- Paid at resignation, retirement, or death/disability.
+
+=== EMPLOYEE STOCK OPTIONS (ESOP) ===
+- Available to Grade B and above after 1 year of service.
+- Vesting schedule: 25% per year over 4 years.
+- Options exercisable within 5 years of vesting.
+- For queries: equity@techcorp.in.
+
+=== REFERRAL BONUS ===
+- Successful hire referral: ₹25,000 (Grade C), ₹40,000 (Grade B), ₹60,000 (Grade A+).
+- Paid after referred employee completes 6 months.
+- Maximum 4 referral bonuses per employee per year.
+
+=== FOOD & TRANSPORT ===
+- Cafeteria subsidy: ₹50/meal (subsidized from ₹120/meal to ₹70/meal).
+- Office cab: Available for employees working before 8 AM or after 8 PM. Book via cab portal.
+- Late night cab (post 10 PM): Free for all employees.

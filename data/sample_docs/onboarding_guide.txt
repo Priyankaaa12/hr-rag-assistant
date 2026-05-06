@@ -1,0 +1,61 @@
+NEW EMPLOYEE ONBOARDING GUIDE
+TechCorp India Pvt. Ltd. | First 30 Days Handbook
+
+=== DAY 1 CHECKLIST ===
+1. Collect your laptop and access card from IT helpdesk (2nd Floor, Block B).
+2. Sign Non-Disclosure Agreement (NDA) – provided by HR on Day 1.
+3. Submit original documents to HR: Offer Letter acknowledgement, PAN card copy, Aadhaar, last 3 months' payslips from previous employer, relieving letter.
+4. Attend induction session at 10:00 AM in the Conference Room A, 3rd Floor.
+5. IT will set up your email (firstname.lastname@techcorp.in) within 4 business hours.
+
+=== ACCOUNTS TO SET UP (WEEK 1) ===
+- HRMS Portal: hrms.techcorp.in (for leave, salary slips, expense claims)
+- Slack Workspace: techcorp.slack.com (primary communication tool)
+- GitHub Enterprise: github.techcorp.in (for engineering teams)
+- Jira: jira.techcorp.in (for project tracking)
+- Confluence: confluence.techcorp.in (for documentation and wikis)
+- VPN: Download GlobalProtect from IT portal. IT will share credentials separately.
+- Email signature template: Available on Confluence under "Brand Assets".
+
+=== IT SUPPORT ===
+- IT Helpdesk: it-helpdesk@techcorp.in | Extension: 1002
+- For laptop issues, hardware replacements, or software installs, raise a ticket at: helpdesk.techcorp.in
+- SLA: P1 (system down) – 2 hours | P2 (partial functionality) – 4 hours | P3 (general query) – 1 business day.
+- Approved software list: MS Office 365, Slack, Zoom, Chrome, Firefox, VS Code, IntelliJ, Python, Docker.
+- To install software not on the approved list, raise an IT exception request.
+
+=== PAYROLL & SALARY ===
+- Salary credited on the last working day of each month.
+- Salary slips available on HRMS portal from the 1st of the following month.
+- To update bank account details, contact payroll@techcorp.in with a cancelled cheque.
+- CTC structure: Basic (40% of CTC) + HRA (20% of Basic) + Special Allowance + PF + Variable Pay.
+- Form 16 issued annually in June for the previous financial year.
+- Income Tax declaration: Submit on HRMS by April 30. Failure results in maximum TDS deduction.
+
+=== PERFORMANCE REVIEW CYCLE ===
+- Annual appraisal: April (for financial year April–March).
+- Mid-year review: October (feedback-only, no rating).
+- Goal setting on HRMS: Due by April 30 of each year.
+- Rating scale: Outstanding (5), Exceeds Expectations (4), Meets Expectations (3), Needs Improvement (2), Unsatisfactory (1).
+- Variable pay disbursed in May based on annual rating.
+
+=== PROBATION PERIOD ===
+- Standard probation: 6 months for all new hires.
+- Confirmation email sent by HR by the end of month 6 if performance meets expectations.
+- During probation: No PL; only SL (6 days) and CL (3 days, prorated) available.
+- Notice period during probation: 1 month (vs 2 months post-confirmation).
+
+=== CODE OF CONDUCT (KEY POINTS) ===
+- Harassment-free workplace: Zero tolerance. Report to hr-confidential@techcorp.in.
+- Conflict of interest: Disclose any outside employment or business interest to HR.
+- Social media: Do not share company information, client names, or project details on personal social media.
+- Data security: Do not use personal USB drives on company devices. All data on company systems is company property.
+- Work hours: Core hours 10 AM – 5 PM IST. Flexible start between 8 AM and 10 AM.
+
+=== KEY CONTACTS ===
+- HR Business Partner: hr@techcorp.in | Ext. 1000
+- IT Helpdesk: it-helpdesk@techcorp.in | Ext. 1002
+- Finance / Payroll: payroll@techcorp.in | Ext. 1003
+- L&D / Training: learning@techcorp.in | Ext. 1004
+- Admin / Facilities: admin@techcorp.in | Ext. 1005
+- CEO: ceo@techcorp.in (for formal escalations only)
